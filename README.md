@@ -223,9 +223,9 @@ Check status here: **Actions** tab → `Selenium CI`
 **Your Name**
 QA Automation Engineer | Java • Selenium • TestNG • CI/CD
 
-- 💼 LinkedIn: `https://www.linkedin.com/in/YOUR_LINKEDIN`
-- 🐙 GitHub: `https://github.com/YOUR_USERNAME`
-- 📧 Email: `your.email@example.com`
+- 💼 LinkedIn: `https://www.linkedin.com/in/Ankush-](https://www.linkedin.com/in/ankush-matre-29aa39259`
+- 🐙 GitHub: `https://github.com/Ankush-Matre`
+- 📧 Email: `ankushmatre4321@gmail.com`
 
 > Open to **QA Automation / SDET** opportunities. Feel free to connect!
 

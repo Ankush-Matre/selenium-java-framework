@@ -223,7 +223,7 @@ Check status here: **Actions** tab → `Selenium CI`
 **Your Name**
 QA Automation Engineer | Java • Selenium • TestNG • CI/CD
 
-- 💼 LinkedIn: `https://www.linkedin.com/in/Ankush-](https://www.linkedin.com/in/ankush-matre-29aa39259`
+- 💼 LinkedIn: `https://www.linkedin.com/in/ankush-matre-29aa39259`
 - 🐙 GitHub: `https://github.com/Ankush-Matre`
 - 📧 Email: `ankushmatre4321@gmail.com`
 
